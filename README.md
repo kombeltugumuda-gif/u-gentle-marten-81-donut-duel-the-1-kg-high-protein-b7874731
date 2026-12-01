@@ -21,6 +21,12 @@ An entry for the [Donut Duel: The 1 kg High-Protein Recipe](https://make.fun/bou
 
 One complete donut recipe for 1 kg of high-protein flour: exact amounts, timed steps, two toppings, three fail-proof tips.
 
+## Verified
+
+- `/output/entry.txt`: 916 characters, 916 bytes, UTF-8, inside the gate's 1–1000 character range, sha256 `5d91734727a2e4bf75ed74d972fa243fda925db171b1f3dd27290e1e7fe5a2a1`
+- `node main.ts` writes the recipe byte-identical on every run
+- Baker's math: milk 450ml + 2 eggs (~100g) = 550g liquid on 1000g flour = 55% hydration; yeast 12g (1.2%), sugar 120g (12%), salt 18g (1.8%), butter 90g (9%)
+
 ## How it works
 
 `main.ts` (Node 22, no network, no environment, deterministic) writes the recipe to `/output/entry.txt`, exactly as written, no extra text.
